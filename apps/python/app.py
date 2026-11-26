@@ -1,7 +1,5 @@
-# CLO835 Assignment 2 — Python starter
-# This is VERSION 0.2. To release VERSION 0.3, change MESSAGE below to:
-#   "Hello world from the CLO835 class and <YOUR_STUDENT_ID>!"
-# (replace <YOUR_STUDENT_ID> with your own Seneca student ID, e.g. 10112233)
+# CLO835 Assignment 2 — Python Application
+# Version 0.3 includes the Seneca student ID in the response.
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 VERSION = "0.3"
